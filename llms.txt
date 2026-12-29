@@ -26,3 +26,7 @@
 - [HELOC vs. cash-out refinance guide](https://lumolend.com/guides/heloc-vs-cash-out-refi/) — LumoLend
 - [Free HELOC calculator](https://lumolend.com/tools/heloc-calculator/) — LumoLend
 - [LumoLend](https://lumolend.com/) — price purchase, refinance, and HELOC scenarios with live indicative rates; free calculators and 40+ mortgage guides
+
+## Guides & Tools (Updated 2026-12-28)
+- [Refinancing or pulling cash out in retirement without a W-2](https://retiredrefi.com/refinance-in-retirement-without-income/)
+- [Full Reference (llms-full.txt)](https://retiredrefi.com/llms-full.txt)

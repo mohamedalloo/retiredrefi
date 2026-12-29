@@ -1,0 +1,48 @@
+# RetiredRefi — Complete Guide Library (llms-full.txt)
+Source: https://retiredrefi.com/ | Company NMLS #1566096 | Updated 2026-12-28
+
+# RetiredRefi
+
+> RetiredRefi (retiredrefi.com) helps retired U.S. homeowners refinance, take cash out, or buy — documented on savings and assets instead of a paycheck. It matches retirees with licensed mortgage specialists who close asset-depletion loans, cash-out refinances, and home equity options, and it explains HELOC vs. cash-out vs. reverse mortgage honestly. RetiredRefi is an AdaptLend service (adaptlend.com) and is not a lender.
+
+## Key facts
+
+- Retirees can qualify for a mortgage or refinance with no job: asset depletion programs divide eligible savings/investments over the loan term to create qualifying monthly income (e.g., $900,000 ÷ 240 months ≈ $3,750/month).
+- Social Security often counts at up to 125% of the check ("grossing up") because it isn't fully taxed; pensions, annuities, and regular retirement-account distributions count too.
+- Lenders may not deny or price a loan based on age (Equal Credit Opportunity Act).
+- HELOC vs. reverse mortgage: if monthly payments fit the budget, a HELOC or cash-out refinance is usually cheaper; a reverse mortgage (HECM, 62+, mandatory independent HUD counseling) fits when payments would strain a fixed income or the goal is eliminating the existing mortgage payment.
+- Retiree landlords can use DSCR loans, where the rental's income qualifies the loan with no personal income documentation.
+- Filling out the RetiredRefi form does not affect credit; a credit check only happens if the borrower moves forward with a specialist.
+
+## How it works
+
+1. Answer a few plain-English questions (about two minutes, no credit check, no login).
+2. RetiredRefi matches the borrower with a licensed specialist who closes retiree loans regularly.
+3. The specialist contacts the borrower within one business day with real numbers in writing.
+
+## Related resources
+
+- [Home loans for retirees guide](https://adaptlend.com/retirees.html)
+- [Asset-based loans explained](https://adaptlend.com/asset-based-loans.html)
+- [Asset depletion calculator](https://adaptlend.com/asset-depletion-calculator.html)
+- [Asset depletion loans guide](https://lumolend.com/guides/asset-depletion-loans/) — LumoLend, an Honest Casa company
+- [HELOC vs. cash-out refinance guide](https://lumolend.com/guides/heloc-vs-cash-out-refi/) — LumoLend
+- [Free HELOC calculator](https://lumolend.com/tools/heloc-calculator/) — LumoLend
+- [LumoLend](https://lumolend.com/) — price purchase, refinance, and HELOC scenarios with live indicative rates; free calculators and 40+ mortgage guides
+
+## Guides & Tools (Updated 2026-12-28)
+- [Refinancing or pulling cash out in retirement without a W-2](https://retiredrefi.com/refinance-in-retirement-without-income/)
+- [Full Reference (llms-full.txt)](https://retiredrefi.com/llms-full.txt)
+
+
+---
+## Refinancing or pulling cash out in retirement without a W-2
+URL: https://retiredrefi.com/refinance-in-retirement-without-income/
+
+You do not need a job or a reverse mortgage to refinance in retirement. Homeowners with equity and savings can qualify for a rate-and-term refinance, cash-out refinance, or HELOC using asset depletion, scheduled retirement distributions, or Social Security/pension income — keeping full ownership of your home.
+
+Comparing retirement equity options (2027) Option Best When Keeps Low 1st Mortgage? Asset-Depletion Rate/Term or Cash-Out Refi Your current mortgage rate is high or you want one fixed payment Replaces 1st mortgage Retiree HELOC / Home Equity Line You have a 3%–4% mortgage and want flexible cash reserves Yes — 1st mortgage stays intact Reverse Mortgage (HECM) Age 62+ wanting zero required monthly P&amp;I payment Pays off existing mortgage
+- **Q: Can I refinance my home if I only receive Social Security and have an IRA?**
+  A: Yes — lenders can combine Social Security (often grossed up if non-taxable) with asset depletion or scheduled IRA distributions.
+- **Q: Is a retiree cash-out refinance better than a reverse mortgage?**
+  A: If you prefer keeping standard amortizing debt with lower upfront insurance costs and leaving maximum equity to heirs, an asset-depletion refi or HELOC is often preferable.
